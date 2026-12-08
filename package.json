@@ -1,0 +1,22 @@
+{
+  "name": "shein-turbah-store",
+  "version": "0.1.0",
+  "private": true,
+  "description": "متجر شي إن التربة للتخفيضات - خادم Express + واجهة React",
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "dev": "node --env-file=.env server/index.js",
+    "start": "node server/index.js",
+    "build": "npm --prefix client ci --no-audit --no-fund && npm --prefix client run build",
+    "test": "node --test tests/unit.test.js tests/api.test.js"
+  },
+  "dependencies": {
+    "compression": "^1.7.5",
+    "cookie-parser": "^1.4.7",
+    "express": "^4.21.2",
+    "helmet": "^8.0.0",
+    "mysql2": "^3.11.5"
+  }
+}

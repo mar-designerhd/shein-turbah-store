@@ -1,0 +1,42 @@
+:root {
+  --red: #d00000;
+  --black: #111111;
+  --yellow: #ffc300;
+  --bg: #ffffff;
+  --text: #1a1a1a;
+  --muted: #666666;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: Tajawal, Cairo, "Segoe UI", Tahoma, sans-serif;
+  background: var(--bg);
+  color: var(--text);
+  min-height: 100vh;
+}
+
+.page { max-width: 640px; margin: 0 auto; padding: 2rem 1rem; text-align: center; }
+
+.header { margin-bottom: 2rem; }
+.tag {
+  display: inline-block;
+  background: var(--yellow);
+  color: var(--black);
+  font-weight: 700;
+  padding: 0.15rem 0.9rem;
+  border-radius: 0.4rem;
+  transform: rotate(-4deg);
+  margin-bottom: 0.5rem;
+}
+.logo { font-size: 3rem; font-weight: 800; }
+.logo .red { color: var(--red); }
+.logo .black { color: var(--black); }
+.logo .small { font-size: 1.2rem; color: var(--muted); }
+
+.main p { margin: 0.75rem 0; }
+.announce { background: var(--yellow); padding: 0.75rem; border-radius: 0.5rem; font-weight: 700; }
+.soon { font-size: 1.4rem; font-weight: 700; }
+.hint, .meta { color: var(--muted); }
+.error { color: var(--red); font-weight: 700; }
+.loading { color: var(--muted); }
